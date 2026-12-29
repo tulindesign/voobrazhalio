@@ -1,8 +1,23 @@
 [← К игре](../README.md) · [Режимы](guide.md) · [Установка](play.md)
 
-# Воображалио на iPhone
+# Воображалио на телефоне
 
-Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.27) доступны установщики для Mac и Windows.
+## Android
+
+[Скачать APK для Android 10+](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Android-1.27-40.apk) · [Как установить и обновить](play.md#android)
+
+На главном экране нажмите «Играть». В зоопарке выберите малую панду и коснитесь клетки рядом с её вольером. Два участка объединятся, а у панд появится малыш. Поверните экран, чтобы рассмотреть новый вольер. Кнопка или жест «Назад» откроет паузу.
+
+<p align="center">
+  <img src="images/android-menu-127.png" width="18%" alt="Меню в портретной ориентации">
+  <img src="images/android-zoo-127.png" width="79%" alt="Зоопарк после поворота. Семья малых панд в общем вольере">
+</p>
+
+Снимки сделаны в эмуляторе Android 16. На других устройствах скорость игры и возможности камеры зависят от телефона. Для сетевой игры «Два iPhone» нужны два устройства Apple.
+
+## iPhone
+
+Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.27) доступны установщики для Android, Mac и Windows.
 
 <p align="center"><img src="images/home-phone-122.jpg" width="275" alt="Заставка на iPhone. Название над сёстрами, кнопка «Играть» под альбомом"></p>
 

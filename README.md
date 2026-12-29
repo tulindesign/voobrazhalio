@@ -7,9 +7,10 @@
   1–4 игрока · 3 истории · 30 трасс · 19 режимов
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Mac-1.27-40.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Windows-x64-Setup-1.27-40.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.27"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.27"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Mac-1.27-40.dmg"><img src="docs/images/macos.svg" width="204" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Windows-x64-Setup-1.27-40.exe"><img src="docs/images/windows.svg" width="204" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Android-1.27-40.apk"><img src="docs/images/android.svg" width="204" alt="Скачать для Android 10 и новее · APK"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.27"><img src="docs/images/notes.svg" width="204" alt="Что нового в версии 1.27"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -20,6 +21,12 @@
 ![Воображалио · Главное меню и альбом сестёр](docs/images/home-122.jpg)
 
 **Стройте острова, раскрашивайте сцены или отправляйтесь в одну из трёх историй.** Нажмите «Играть» и выберите занятие. Можно играть одному или вместе за одним экраном.
+
+### Теперь на Android
+
+[Скачайте игру для Android 10 и новее](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Android-1.27-40.apk) · APK, 571 МБ. После установки можно играть без интернета. Поверните телефон во время стройки, чтобы видеть больше острова. Прогресс останется на устройстве.
+
+[Как установить и обновить игру](docs/play.md#android) · [Снимки с экрана](docs/phone.md#android)
 
 ### Музыка в меню · Новое в 1.27
 
@@ -150,9 +157,10 @@
 | --- | --- | --- |
 | [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Mac-1.27-40.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
 | [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Windows-x64-Setup-1.27-40.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Android-1.27-40.apk) | Android 10+, актуальный Android System WebView, WebGL 2 | Откройте скачанный APK. [Пошаговая инструкция](docs/play.md#android) |
 | iPhone | Отдельная тестовая сборка | [Посмотреть вертикальный и горизонтальный интерфейсы](docs/phone.md) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/SHA256SUMS.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [SHA-256 для Mac и Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/SHA256SUMS.txt) · [SHA-256 для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/SHA256-Android-1.27-40.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 

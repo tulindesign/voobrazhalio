@@ -233,4 +233,4 @@
 
 <img src="images/family-116.jpg" width="650" alt="Портрет героя и выбор движений">
 
-[На главную](../README.md) · [Как играть вдвоём](play.md) · [Версия для iPhone](phone.md)
+[На главную](../README.md) · [Как играть вдвоём](play.md) · [На телефоне](phone.md)
