@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="docs/images/dragon.png" width="100" alt="Зелёный дракончик из альбома">
+  <img src="docs/images/icon.png" width="100" alt="Милана и Алиса зажигают искру карандашами">
 </p>
-<h1 align="center">За краем листа</h1>
+<h1 align="center">Воображалио</h1>
 <p align="center">
   <strong>Семейная 3D-игра на русском</strong><br>
   1–4 игрока · 3 истории · 30 трасс · 18 режимов
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/Za-kraem-lista-Mac-1.21-31.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/Za-kraem-lista-Windows-x64-Setup-1.21-31.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.21"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.21"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.22/Voobrazhalio-Mac-1.22-33.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.22/Voobrazhalio-Windows-x64-Setup-1.22-33.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.22"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.22"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -17,11 +17,23 @@
   <a href="docs/technology.md">Технологии</a>
 </p>
 
+![Воображалио · Главное меню и альбом сестёр](docs/images/home-122.jpg)
+
+**Стройте острова, раскрашивайте сцены или отправляйтесь в одну из трёх историй.** Нажмите «Играть» и выберите занятие. Можно играть одному или вместе за одним экраном.
+
+### Что нового в 1.22
+
+«За краем листа» теперь называется **«Воображалио»**. На значке две сестры касаются кончиками карандашей. На заставке эта же искра появляется под волной букв. При обновлении на том же устройстве прогресс и постройки сохраняются.
+
+В городе, зоопарке и динопарке игра тратит меньше времени на землю и траву за пределами кадра. Подойдите поближе к дереву, чтобы разглядеть листья, цветы и мох у корней.
+
+## Дракон за краем листа
+
 ![Милана и Алиса дорисовывают дракончику крылья](docs/images/album.jpg)
 
 Милана и Алиса рисуют дракончика. Он хочет домой, а дорога не помещается на листе. Откройте альбом вместе с сёстрами и помогите дракону найти путь через джунгли, море и снежные горы.
 
-## Новое в 1.21 · Живые острова
+## Как растут острова
 
 Поставьте два домика смотрителя бок о бок. У них появится общая крыша и садик. Продолжите ряд, чтобы получить несколько усадеб. Между прудами исчезает берег, а вдоль нового моста загораются фонари.
 
@@ -102,11 +114,11 @@
 
 | Платформа | Что понадобится | Как начать |
 | --- | --- | --- |
-| [Скачать для Mac](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/Za-kraem-lista-Mac-1.21-31.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
-| [Скачать для Windows](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/Za-kraem-lista-Windows-x64-Setup-1.21-31.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.22/Voobrazhalio-Mac-1.22-33.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
+| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.22/Voobrazhalio-Windows-x64-Setup-1.22-33.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
 | iPhone | Отдельная тестовая сборка | [Посмотреть вертикальный и горизонтальный интерфейсы](docs/phone.md) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/SHA256SUMS.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.22/SHA256SUMS.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 
@@ -116,4 +128,4 @@
 
 Сцены работают на [Three.js](https://threejs.org/) и [WebGL](https://www.khronos.org/webgl/). Для моделей использованы [Meshy](https://www.meshy.ai/) и [Blender](https://github.com/blender/blender). За жесты отвечает [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker/web_js), за распознавание русских ответов — [Vosk](https://alphacephei.com/vosk/). Обе функции обрабатывают данные на устройстве.
 
-[Технологии, авторы моделей и лицензии](docs/technology.md) · [Все выпуски](https://github.com/tulindesign/za-kraem-lista/releases)
+[Технологии, авторы моделей и лицензии](docs/technology.md) · [Все выпуски](https://github.com/tulindesign/voobrazhalio/releases)
