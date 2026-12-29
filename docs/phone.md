@@ -2,7 +2,7 @@
 
 # Воображалио на iPhone
 
-Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.22) доступны установщики для Mac и Windows.
+Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.23) доступны установщики для Mac и Windows.
 
 <p align="center"><img src="images/home-phone-122.jpg" width="275" alt="Заставка на iPhone. Название над сёстрами, кнопка «Играть» под альбомом"></p>
 
