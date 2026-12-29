@@ -4,12 +4,12 @@
 <h1 align="center">За краем листа</h1>
 <p align="center">
   <strong>Семейная 3D-игра на русском</strong><br>
-  1–4 игрока · 3 истории · 30 трасс · 17 занятий в Игровой
+  1–4 игрока · 3 истории · 30 трасс · 17 режимов
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.15/Za-kraem-lista-Mac-1.15-25.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.15/Za-kraem-lista-Windows-x64-Setup-1.15-25.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.15"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.15"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.16/Za-kraem-lista-Mac-1.16-26.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.16/Za-kraem-lista-Windows-x64-Setup-1.16-26.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.16"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.16"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -23,32 +23,36 @@
 
 ## С чего начать
 
-**«Играть»** открывает три истории по десять глав. В первой вы ищете дорогу для дракона, во второй вместе с Кляксой возвращаете улыбки на семейный портрет, а в третьей догоняете вещи, которые взяли отпуск.
+Нажмите **«Играть»**. Первая плитка открывает **«Лес рассвета»**. Ищите огоньки в лесу, открывайте заклинания и знакомьтесь с его обитателями.
+
+![В Игровой десять плиток. Слева вверху Лес рассвета и Истории](docs/images/room-116.jpg)
+
+Вторая плитка, **«Истории»**, открывает три книги по десять глав. В первой вы ищете дорогу для дракона, во второй вместе с Кляксой возвращаете улыбки на семейный портрет, а в третьей догоняете вещи, которые взяли отпуск.
 
 <p align="center">
-  <img src="docs/images/books.jpg" width="49%" alt="Обложки трёх историй">
+  <img src="docs/images/books-116.jpg" width="49%" alt="Обложки трёх историй">
   <img src="docs/images/adventure.jpg" width="49%" alt="В первой главе два игрока собирают краску среди динозавров">
 </p>
 
-**«Забеги»** подойдут для короткой партии. Герои бегут сами. Меняйте дорожки, прыгайте через брёвна и пригибайтесь под препятствиями. Для начала можно выбрать «Только бег».
+**«Гонки» → «Забеги»** подойдут для короткой партии. Герои бегут сами. Меняйте дорожки, прыгайте через брёвна и пригибайтесь под препятствиями. Для начала можно выбрать «Только бег».
 
 <p align="center">
   <img src="docs/images/race.jpg" width="49%" alt="Два игрока на трассе «Погоня за драконом»">
-  <img src="docs/images/sled.jpg" width="49%" alt="Зимняя гонка в режиме «Сани с ветерком» из Игровой">
+  <img src="docs/images/sled.jpg" width="49%" alt="Зимняя гонка в режиме «Сани с ветерком» из раздела «Гонки»">
 </p>
 
-**«Игровая»** открыта с первого запуска. Хотите поиграть вместе? Попробуйте «Семейный кубок». За четыре раунда вы украсите торт, отыщете клад, закрасите поле и промчитесь на санях.
+В **«Рецептах»** можно украсить торт в «Кафе у Мишки» или сварить зелье в «Лавке Огонька». Попробуйте распределить работу между игроками.
 
 <p align="center">
   <img src="docs/images/cafe.jpg" width="49%" alt="Торт с клубникой в «Кафе у Мишки»">
   <img src="docs/images/potions.jpg" width="49%" alt="Рецепт зелья в «Лавке Огонька»">
 </p>
 
-<p align="center"><a href="docs/guide.md"><strong>Открыть путеводитель по всем 17 занятиям →</strong></a></p>
+<p align="center"><a href="docs/guide.md"><strong>Открыть путеводитель по всем 17 режимам →</strong></a></p>
 
 ## Постройте свой остров
 
-Откройте **«Город мечты»** и проведите кистью воды по лугу. Перекиньте мост через новую речку. Поставьте рядом два одинаковых домика, и у них появится общая крыша.
+Откройте **«Строительство» → «Город мечты»** и проведите кистью воды по лугу. Перекиньте мост через новую речку. Поставьте рядом два одинаковых домика, и у них появится общая крыша.
 
 ![Поселение в Яблочной долине с башнями и мостами, вид из фоторежима](docs/images/island.jpg)
 
@@ -72,11 +76,11 @@
 
 | Платформа | Что понадобится | Как начать |
 | --- | --- | --- |
-| [Скачать для Mac](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.15/Za-kraem-lista-Mac-1.15-25.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
-| [Скачать для Windows](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.15/Za-kraem-lista-Windows-x64-Setup-1.15-25.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Mac](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.16/Za-kraem-lista-Mac-1.16-26.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
+| [Скачать для Windows](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.16/Za-kraem-lista-Windows-x64-Setup-1.16-26.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
 | iPhone | Отдельная тестовая сборка | [Посмотреть вертикальный и горизонтальный интерфейсы](docs/phone.md) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.15/SHA256SUMS.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.16/SHA256SUMS.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 
