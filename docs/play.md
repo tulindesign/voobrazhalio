@@ -2,13 +2,13 @@
 
 # Первый запуск
 
-Скачайте установщик для своего компьютера. В [выпуске 1.26](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.26) также есть архивы **Source code**. В них лежат файлы этой страницы и иллюстрации. Для игры нужен DMG или EXE.
+Скачайте установщик для своего компьютера. В [выпуске 1.27](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.27) также есть архивы **Source code**. В них лежат файлы этой страницы и иллюстрации. Для игры нужен DMG или EXE.
 
 Прежнее название игры — «За краем листа». Чтобы продолжить с прежнего места, обновляйте игру под той же учётной записью. Перед обновлением закройте игру.
 
 ## Mac
 
-[Скачать для macOS, 661 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.26/Voobrazhalio-Mac-1.26-39.dmg)
+[Скачать для macOS, 662 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Mac-1.27-40.dmg)
 
 1. Откройте скачанный DMG. Одна сборка подходит для чипов Apple и процессоров Intel, начиная с macOS 13.
 2. Перетащите «Воображалио» в «Программы» и извлеките образ.
@@ -18,7 +18,7 @@
 
 ## Windows
 
-[Скачать для Windows x64, 658 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.26/Voobrazhalio-Windows-x64-Setup-1.26-39.exe)
+[Скачать для Windows x64, 658 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Windows-x64-Setup-1.27-40.exe)
 
 1. Понадобятся около 800 МБ свободного места и Microsoft Edge или Google Chrome. Игра открывается в отдельном окне.
 2. Закройте предыдущую версию игры, если она запущена. Откройте EXE. Установщик не подписан сертификатом издателя, поэтому Windows может показать предупреждение.
@@ -27,18 +27,18 @@
 <details>
 <summary><strong>Как проверить скачанный файл</strong></summary>
 
-Откройте [список SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.26/SHA256SUMS.txt) и сравните всю строку для своего файла с результатом команды. Запускайте её из папки, куда сохранили установщик.
+Откройте [список SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/SHA256SUMS.txt) и сравните всю строку для своего файла с результатом команды. Запускайте её из папки, куда сохранили установщик.
 
 **Терминал на Mac**
 
 ```sh
-shasum -a 256 Voobrazhalio-Mac-1.26-39.dmg
+shasum -a 256 Voobrazhalio-Mac-1.27-40.dmg
 ```
 
 **PowerShell в Windows**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Voobrazhalio-Windows-x64-Setup-1.26-39.exe
+Get-FileHash -Algorithm SHA256 .\Voobrazhalio-Windows-x64-Setup-1.27-40.exe
 ```
 
 Регистр букв не важен. Если цифры или буквы отличаются, не запускайте файл. [Справка Microsoft о Get-FileHash](https://learn.microsoft.com/ru-ru/powershell/module/microsoft.powershell.utility/get-filehash)
@@ -58,6 +58,12 @@ Get-FileHash -Algorithm SHA256 .\Voobrazhalio-Windows-x64-Setup-1.26-39.exe
 ![Дом смотрителя и верхние этажи](images/growth-123.jpg)
 
 [Как выглядела стройка в версии 1.21](images/grove-121.png)
+
+## Музыка и эффекты
+
+Откройте настройки на главном экране. Ползунок **«Музыка в меню»** меняет громкость мелодии, а кнопка **«Другая мелодия»** переключает её. Всего доступно 12 мелодий. Можно отключить музыку и оставить шаги, сигналы и подсказки, сдвинув первый ползунок до конца влево.
+
+Внутри игры и на паузе фоновая музыка не звучит. Если вы меняете её громкость из паузы, результат будет слышен при возвращении в меню.
 
 ## Время и задания
 

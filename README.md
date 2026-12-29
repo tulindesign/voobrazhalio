@@ -7,9 +7,9 @@
   1–4 игрока · 3 истории · 30 трасс · 19 режимов
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.26/Voobrazhalio-Mac-1.26-39.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.26/Voobrazhalio-Windows-x64-Setup-1.26-39.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.26"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.26"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Mac-1.27-40.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Windows-x64-Setup-1.27-40.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.27"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.27"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -21,7 +21,11 @@
 
 **Стройте острова, раскрашивайте сцены или отправляйтесь в одну из трёх историй.** Нажмите «Играть» и выберите занятие. Можно играть одному или вместе за одним экраном.
 
-### Настройки на телефоне · Новое в 1.26
+### Музыка в меню · Новое в 1.27
+
+В меню музыка звучит тише и плавно затихает, когда вы начинаете играть. В «Найди дома» за верную находку слышен короткий сигнал. Громкость музыки и эффектов можно [настроить отдельно](docs/play.md#музыка-и-эффекты).
+
+### Настройки на телефоне · Версия 1.26
 
 В [«Клавишах»](docs/images/keys-126.jpg) видны оба игрока. При повороте телефона движения и остальные команды встают рядом. В [«Авторах»](docs/images/credits-126.jpg) крупнее текст лицензий, а длинные ссылки переносятся по ширине экрана. [Как поменять клавиши](docs/phone.md#настройки)
 
@@ -144,11 +148,11 @@
 
 | Платформа | Что понадобится | Как начать |
 | --- | --- | --- |
-| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.26/Voobrazhalio-Mac-1.26-39.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
-| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.26/Voobrazhalio-Windows-x64-Setup-1.26-39.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Mac-1.27-40.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
+| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Windows-x64-Setup-1.27-40.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
 | iPhone | Отдельная тестовая сборка | [Посмотреть вертикальный и горизонтальный интерфейсы](docs/phone.md) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.26/SHA256SUMS.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/SHA256SUMS.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 
