@@ -7,9 +7,9 @@
   1–4 игрока · 3 истории · 30 трасс · 18 режимов
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.19/Za-kraem-lista-Mac-1.19-29.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.19/Za-kraem-lista-Windows-x64-Setup-1.19-29.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.19"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.19"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/Za-kraem-lista-Mac-1.20-30.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/Za-kraem-lista-Windows-x64-Setup-1.20-30.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.20"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.20"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -21,7 +21,15 @@
 
 Милана и Алиса рисуют дракончика. Он хочет домой, а дорога не помещается на листе. Откройте альбом вместе с сёстрами и помогите дракону найти путь через джунгли, море и снежные горы.
 
-## Новое в 1.19 · 100 раскрасок
+## Новое в 1.20 · Время и задания
+
+В **«Настройках» → «Время и задания»** можно договориться о перерывах. Например, после 15 минут игры ребёнок убирает игрушки, заправляет постель и отмечает оба дела. Взрослый проверяет список и разрешает ещё 15 минут.
+
+![Три шага в симуляторе iPhone 12 mini. Выбор времени, отметка первого дела и подтверждение взрослым](docs/images/family-time-120.png)
+
+Таймер изначально выключен. Выберите подходящие задания из 34 готовых или напишите свои. [Как настроить перерывы и сохранить запасной код](docs/play.md#время-и-задания)
+
+## 100 раскрасок
 
 Загляните в **«Играть» → «Краски и поиск» → «Раскраски»**. В одном альбоме собраны 50 небольших рисунков и 50 больших сцен. Начать можно с любого листа.
 
@@ -86,11 +94,11 @@
 
 | Платформа | Что понадобится | Как начать |
 | --- | --- | --- |
-| [Скачать для Mac](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.19/Za-kraem-lista-Mac-1.19-29.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
-| [Скачать для Windows](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.19/Za-kraem-lista-Windows-x64-Setup-1.19-29.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Mac](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/Za-kraem-lista-Mac-1.20-30.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
+| [Скачать для Windows](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/Za-kraem-lista-Windows-x64-Setup-1.20-30.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
 | iPhone | Отдельная тестовая сборка | [Посмотреть вертикальный и горизонтальный интерфейсы](docs/phone.md) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.19/SHA256SUMS.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/SHA256SUMS.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 
