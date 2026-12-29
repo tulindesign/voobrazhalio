@@ -2,11 +2,11 @@
 
 # Первый запуск
 
-Скачайте установщик для своего компьютера. В [выпуске 1.20](https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.20) также есть архивы **Source code**. В них лежат файлы этой страницы и иллюстрации. Для игры нужен DMG или EXE.
+Скачайте установщик для своего компьютера. В [выпуске 1.21](https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.21) также есть архивы **Source code**. В них лежат файлы этой страницы и иллюстрации. Для игры нужен DMG или EXE.
 
 ## Mac
 
-[Скачать для macOS, 576 МБ](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/Za-kraem-lista-Mac-1.20-30.dmg)
+[Скачать для macOS, 614 МБ](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/Za-kraem-lista-Mac-1.21-31.dmg)
 
 1. Откройте скачанный DMG. Одна сборка подходит для чипов Apple и процессоров Intel, начиная с macOS 13.
 2. Перетащите «За краем листа» в «Программы» и извлеките образ.
@@ -16,7 +16,7 @@
 
 ## Windows
 
-[Скачать для Windows x64, 573 МБ](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/Za-kraem-lista-Windows-x64-Setup-1.20-30.exe)
+[Скачать для Windows x64, 611 МБ](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/Za-kraem-lista-Windows-x64-Setup-1.21-31.exe)
 
 1. Понадобятся около 800 МБ свободного места и Microsoft Edge или Google Chrome. Игра открывается в отдельном окне.
 2. Закройте предыдущую версию игры, если она запущена. Откройте EXE. Установщик не подписан сертификатом издателя, поэтому Windows может показать предупреждение.
@@ -25,23 +25,32 @@
 <details>
 <summary><strong>Как проверить скачанный файл</strong></summary>
 
-Откройте [список SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/SHA256SUMS.txt) и сравните всю строку для своего файла с результатом команды. Запускайте её из папки, куда сохранили установщик.
+Откройте [список SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/SHA256SUMS.txt) и сравните всю строку для своего файла с результатом команды. Запускайте её из папки, куда сохранили установщик.
 
 **Терминал на Mac**
 
 ```sh
-shasum -a 256 Za-kraem-lista-Mac-1.20-30.dmg
+shasum -a 256 Za-kraem-lista-Mac-1.21-31.dmg
 ```
 
 **PowerShell в Windows**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Za-kraem-lista-Windows-x64-Setup-1.20-30.exe
+Get-FileHash -Algorithm SHA256 .\Za-kraem-lista-Windows-x64-Setup-1.21-31.exe
 ```
 
 Регистр букв не важен. Если цифры или буквы отличаются, не запускайте файл. [Справка Microsoft о Get-FileHash](https://learn.microsoft.com/ru-ru/powershell/module/microsoft.powershell.utility/get-filehash)
 
 </details>
+
+## Как растёт остров
+
+1. В меню **«Играть» → «Строительство»** откройте «Зоопарк» или «Динопарк». В разделе «Здания» выберите дом смотрителя. Поставьте его дважды на клетках с общей стороной. Дом вырастет. Если коснуться только углом, останутся два отдельных дома.
+2. В разделе «Растения» соберите грибную поляну. На одной клетке помещается четыре маленькие посадки. Одинаковые растения могут соединиться и на границе клеток.
+3. Поставьте два пруда с кувшинками рядом. Берег между ними исчезнет. В городе и обоих парках из двух прямых секций моста получается один пролёт.
+4. Уберите участок ластиком. Берега, дорожки и соседние постройки перестроятся. Кнопки со стрелками возвращают и повторяют последнее действие.
+
+![Пример роста дома и моста](images/grove-121.png)
 
 ## Время и задания
 

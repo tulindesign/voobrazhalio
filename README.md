@@ -7,9 +7,9 @@
   1–4 игрока · 3 истории · 30 трасс · 18 режимов
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/Za-kraem-lista-Mac-1.20-30.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/Za-kraem-lista-Windows-x64-Setup-1.20-30.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.20"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.20"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/Za-kraem-lista-Mac-1.21-31.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/Za-kraem-lista-Windows-x64-Setup-1.21-31.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.21"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.21"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -21,7 +21,15 @@
 
 Милана и Алиса рисуют дракончика. Он хочет домой, а дорога не помещается на листе. Откройте альбом вместе с сёстрами и помогите дракону найти путь через джунгли, море и снежные горы.
 
-## Новое в 1.20 · Время и задания
+## Новое в 1.21 · Живые острова
+
+Поставьте два домика смотрителя бок о бок. У них появится общая крыша и садик. Продолжите ряд, чтобы получить несколько усадеб. Между прудами исчезает берег, а вдоль нового моста загораются фонари.
+
+![Начало стройки, общий мост и дом смотрителя на одном, двух, четырёх и шести участках](docs/images/grove-121.png)
+
+В игре 40 новых моделей. Рассмотрите грибы и папоротники под дубами, цветы у воды и свет в окнах. Попробуйте [собрать остров по шагам](docs/play.md#как-растёт-остров) или узнайте, [как игра выбирает детализацию](docs/technology.md#детализация-островов).
+
+## Время и задания
 
 В **«Настройках» → «Время и задания»** можно договориться о перерывах. Например, после 15 минут игры ребёнок убирает игрушки, заправляет постель и отмечает оба дела. Взрослый проверяет список и разрешает ещё 15 минут.
 
@@ -94,11 +102,11 @@
 
 | Платформа | Что понадобится | Как начать |
 | --- | --- | --- |
-| [Скачать для Mac](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/Za-kraem-lista-Mac-1.20-30.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
-| [Скачать для Windows](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/Za-kraem-lista-Windows-x64-Setup-1.20-30.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Mac](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/Za-kraem-lista-Mac-1.21-31.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
+| [Скачать для Windows](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/Za-kraem-lista-Windows-x64-Setup-1.21-31.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
 | iPhone | Отдельная тестовая сборка | [Посмотреть вертикальный и горизонтальный интерфейсы](docs/phone.md) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.20/SHA256SUMS.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.21/SHA256SUMS.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 

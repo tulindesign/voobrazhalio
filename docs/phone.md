@@ -2,7 +2,7 @@
 
 # За краем листа на iPhone
 
-Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.20) доступны установщики для Mac и Windows.
+Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.21) доступны установщики для Mac и Windows.
 
 ## Поверните телефон
 
