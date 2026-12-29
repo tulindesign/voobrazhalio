@@ -1,0 +1,432 @@
+За краем листа • Библиотеки и шрифты
+
+three
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+lucide
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+@fontsource-variable/nunito
+Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+MediaPipe Pose Landmarker Lite / Google. https://developers.google.com/mediapipe/solutions/vision/pose_landmarker
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task
+
+MediaPipe Pose Landmarker Full / Google. https://developers.google.com/mediapipe/solutions/vision/pose_landmarker
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task
+
+Шкатулка загадок • Локальное распознавание русских ответов
+
+Vosk API and vosk-model-small-ru-0.22, Alpha Cephei, Apache License 2.0.
+https://alphacephei.com/vosk/models
+https://github.com/alphacep/vosk-api
+The bundled ru.tar.gz preserves the acoustic model and decoding transducer.
+The general language model was replaced by a minimal graph and a restricted
+word table. A new search grammar is built in memory for each question.
+
+vosk-browser 0.0.8 by Ciaran O'Reilly, Apache License 2.0.
+https://github.com/ccoreilly/vosk-browser
+The bundled worker has been extracted, changed to use only an adjacent local
+model, run without an IndexedDB model cache, release extracted files after
+loading, avoid request logs and notify the UI when a recognizer is ready.
+The Apache license for the above components is included in LICENSE.txt.
+
+Тексты вопросов написаны для игры. Вопросы в этой сборке показаны на экране.
+
+За краем листа • 1.6 • Миры и локации
+Модели из Meshy Community. Геометрия и материалы адаптированы для игры.
+Для опубликованных моделей действуют условия Meshy Community, §3.3.
+https://www.meshy.ai/terms-of-use
+Из игровой копии грибного домика удалены две посторонние детали по бокам.
+
+Деревья и лесная поляна · mikkelkrogh9
+https://www.meshy.ai/posts/trees-01a15369-ad47-7007-8b9f-5292ef7b5f06
+CC0 · карточка автора
+
+Цветы и кустарники · percs4dayz
+https://www.meshy.ai/posts/019f29a3-80d7-7bc5-970a-817787e70ac2
+CC0 · карточка автора
+
+Лесной мост с фонарями · ashen.willow997
+https://www.meshy.ai/posts/woodland-fairy-light-bridge-01a24b2c-f672-704a-a574-f146ef32ac7c
+CC0 · карточка автора
+
+Грибной домик · Lila Faye
+https://www.meshy.ai/posts/stylized-fantasy-mushroom-cottage-01a1efae-329c-70fc-9438-c3c2f6991d27
+CC0 · карточка автора
+
+Снежная бухта · ford-guy-73
+https://www.meshy.ai/posts/01a26b93-8aa2-744a-9114-ca7747bad15a
+CC0 · карточка автора
+
+Королевство сладостей · EmberMallow557
+https://www.meshy.ai/posts/01a231d3-4200-7015-a7c0-45c59a1bb7d6
+CC0 · карточка автора
+
+Древний дуб · Talia Nix
+https://www.meshy.ai/posts/stylized-gnarled-oak-tree-01a1fb3b-4b39-760c-8ae9-a8a2b92380c6
+CC0 · карточка автора
+
+Парящий оазис · umber.moss469
+https://www.meshy.ai/posts/stylized-floating-island-with-waterfalls-01a20cb5-9783-740c-854d-2e572ad30c94
+CC0 · карточка автора
+
+Озеро у водопадов · Fiona Calloway
+https://www.meshy.ai/posts/lush-floating-island-waterfall-sanctuary-01a2333b-3dd8-75ab-afda-374d3ce76b77
+CC0 · карточка автора
+
+Лесной росток · Colton Vance
+https://www.meshy.ai/posts/cute-forest-creature-character-01a1f38e-6e6c-77ee-a0c0-8946240aeba9
+CC0 · карточка автора
+
+Грибной дух Мило · Caleb Boone
+https://www.meshy.ai/posts/mushroom-sprite-woodland-creature-01a1f543-85db-761f-9a1d-a30ce04f801b
+CC0 · карточка автора
+
+Лесная арка · ambermaple
+https://www.meshy.ai/posts/mossy-enchanted-forest-archway-01a21cdc-e23b-73d5-8ef2-85401d01d924
+CC0 · карточка автора
+
+Каменный голем · ashencactus
+https://www.meshy.ai/posts/mossy-stonefist-golem-01a22ff7-1a3c-7373-96b5-c15da1df5dd1
+CC0 · карточка автора
+
+Коралловый риф · Quillforge
+https://www.meshy.ai/posts/vibrant-rainbow-coral-reef-01a222b3-a8f4-7553-8e0c-c974e06127c8
+CC0 · карточка автора
+
+Волшебные кристаллы · Eda Hobbs
+https://www.meshy.ai/posts/arcane-prismatic-crystal-cluster-01a23420-20da-7230-b5aa-2b53d50ee51d
+CC0 · карточка автора
+
+Ветряная мельница · Colton Wells
+https://www.meshy.ai/posts/ivy-fantasy-building-windmill-cottage-01a24fc7-c4ca-7343-9164-51a97e8eeb5b
+CC0 · карточка автора
+
+Дом с мансардой · holominnow823
+https://www.meshy.ai/posts/stylized-medieval-fantasy-cottage-01a1efd2-cbdf-7336-b04a-df1719dca92c
+CC0 · карточка автора
+
+Лунный мотылёк · bravedrifter872
+https://www.meshy.ai/posts/cute-pink-furry-moth-creature-01a1fb44-72a9-737c-b715-674f7c41e1f3
+CC0 · карточка автора
+
+Огонёк · Della Ogden
+https://www.meshy.ai/posts/cute-fire-spirit-creature-01a1ed7f-88b0-767b-b221-59d84a2e057e
+CC0 · карточка автора
+
+Лесная эстафета · EmberGadget477
+https://www.meshy.ai/posts/rustic-forest-running-track-01a24c08-b36a-703d-847c-55078aae9b93
+CC0 · карточка автора
+
+Изумрудная роща · racim6647
+https://www.meshy.ai/posts/01a182c4-fb96-72e4-a4a5-69b839108420
+CC0 · карточка автора
+
+Тропическая тропа · akramkaram1983
+https://www.meshy.ai/posts/01a2611d-814e-762b-8fbb-815c00ff6e23
+CC0 · карточка автора
+
+Страж с янтарным сердцем · giuseppealfiero95
+https://www.meshy.ai/posts/cozy-cat-in-a-box-01a0b0fa-c97e-7103-98de-6b492a27e12a
+CC0 · карточка автора
+
+Розовые кувшинки · ylenia.modesti
+https://www.meshy.ai/posts/water-lily-lowpoly-01a17376-a0e1-7324-9a7d-10f9c1c39664
+CC0 · карточка автора
+
+Сиреневый грибок · AH3GA0
+https://www.meshy.ai/posts/shroomy-019ffae9-b843-72a7-b498-7237d2708b90
+CC0 · карточка автора
+
+Снежный зверёк · Elena Hayes
+https://www.meshy.ai/posts/chibi-horned-frostling-01a22fbb-b70a-7774-ac67-f5e7f24501bf
+CC0 · карточка автора
+
+Древний страж · Kwasaunt
+https://www.meshy.ai/posts/01a1966b-4243-7658-8bcd-8e0c22fe5cee
+CC0 · карточка автора
+
+Страж сиреневых кристаллов · Marble & Co
+https://www.meshy.ai/posts/runic-grovewarden-of-the-lilac-crystals-01a24b1f-3afd-7670-92a5-0a78e7ca36dc
+CC0 · карточка автора
+
+Пушистый мухомор · murkybadger199
+https://www.meshy.ai/posts/fluffy-red-mushroom-buddy-01a235d2-728a-768b-8277-c153962ec609
+CC0 · карточка автора
+
+Заколдованный лес · immediatetiger
+https://www.meshy.ai/posts/019c19e9-017f-79ce-bb65-788bd9c244c4
+CC0 · карточка автора
+
+Мастерская зельеварения · humble_fern904
+https://www.meshy.ai/posts/arcane-alchemist-s-workshop-01a21fc3-b2b7-706c-ac32-6d51ac9a8362
+CC0 · карточка автора
+
+Хозяйка мастерской · Nyllahs
+https://www.meshy.ai/posts/01a11130-11a6-77ee-8663-2f4b80ffcbd7
+CC0 · карточка автора
+
+Пушистый рожок · muhammadyoregamberdiyev
+https://www.meshy.ai/posts/monster-01a086a9-04ef-7481-8a11-fa0e9b9cd1ef
+CC0 · карточка автора
+
+Искра · tekzgeometrydash
+https://www.meshy.ai/posts/Emberling-01a044b8-277d-70d3-9187-b669d209a2c5
+CC0 · карточка автора
+
+Рынок · ZIMBO
+https://www.meshy.ai/posts/village-market-stall-01a1add9-a8c6-7770-af7c-d9bc2f9d4abe
+CC0 · карточка автора
+
+Лесное шале · frostywillow
+https://www.meshy.ai/posts/stylized-fantasy-timber-cottage-01a1f017-73e5-7052-b21d-e84f750ec6b4
+CC0 · карточка автора
+
+Хрустальный дракон · u0034385209
+https://www.meshy.ai/posts/crystel-dragon-01a07c3c-e023-74f0-acd2-99f151e38059
+CC0 · карточка автора
+
+Город мечты · 1.6
+Три модели Meshy Community. Игровые копии подготовлены в Blender.
+
+Лесной дом
+https://www.meshy.ai/posts/stylized-fantasy-wooden-cottage-01a1f16f-6075-7234-908d-05f9954fb0b2
+CC0 · карточка автора
+
+Котёнок
+https://www.meshy.ai/posts/cartoon-orange-tabby-kitten-01a1ed08-9d75-72d1-b818-394455d677c9
+CC0 · карточка автора
+
+Щенок
+https://www.meshy.ai/posts/stylized-tri-color-beagle-dog-01a1ee80-5cc4-7481-a0c4-6459f0052a4c
+CC0 · карточка автора
+
+Колодец · Meshy · 01a2bb7c-4036-71c6-88fe-093324bedf2e
+
+Тележка пекаря · Meshy · 01a2bb7c-4705-754f-86d4-87a9d135b7f4
+
+Таверна с чайником · Meshy · 01a2bb7c-4de4-753b-a721-6ee2f9e1986b
+
+Мельница · Meshy · 01a2bb84-f37e-7345-93f5-f43b8fe7e5fb
+
+Арочный мост · Meshy · 01a2bb87-af2b-7390-84b9-e0b6e2228e7b
+
+Зоопарк и Динопарк · Игровые модели
+Для этой игры созданы в Meshy и подготовлены в Blender.
+Красная панда · RedPanda.glb · Meshy 01a2bba4-dc2f-74bd-8515-61da7b0e5470
+Слон · Elephant.glb · Meshy 01a2bba5-73f4-7352-b9b4-25adb56af8c9
+Жираф · Giraffe.glb · Meshy 01a2bba4-ce7a-7319-8520-ba83223aaf15
+Тигр · Tiger.glb · Meshy 01a2bba5-8209-7691-9cca-58d0ff8f5c16
+Зебра · Zebra.glb · Meshy 01a2bba5-8ca5-7379-96c1-39b486e7fae5
+Пингвин · PenguinZoo.glb · Meshy 01a2bba5-eac9-7137-b626-c4eabaa7d3ae
+Лев · LionZoo.glb · Meshy 01a2bbbf-42c4-7736-9f20-96156e49993d
+Бегемот · HippoZoo.glb · Meshy 01a2bbbf-3d50-720b-af15-9555408d72e8
+Носорог · RhinoZoo.glb · Meshy 01a2bbbf-49ec-749c-964b-a577e82bcb45
+Большая панда · GiantPanda.glb · Meshy 01a2bbbf-4f72-76b5-b5fc-029358a1457f
+Фенек · Fennec.glb · Meshy 01a2bbbf-54e8-7380-b559-30a287420fdc
+Альпака · Alpaca.glb · Meshy 01a2bbbf-5c3e-723a-8ec1-c4deb745eb3a
+Капибара · Capybara.glb · Meshy 01a2bbc0-8b24-7242-8077-423be3838fba
+Лемур · LemurZoo.glb · Meshy 01a2bbc0-922a-7553-8caa-0b06c869478c
+Тираннозавр · Rex.glb · Meshy 01a2bba5-d4c7-7409-aa23-9e9af679a794
+Трицератопс · Triceratops.glb · Meshy 01a2bba5-dae9-768e-91a8-5a5d24ae8c8f
+Стегозавр · Stegosaurus.glb · Meshy 01a2bba5-e11e-775f-8a35-1028f9116fb7
+Бронтозавр · Bronto.glb · Meshy 01a2bba4-e1cd-7447-9287-fe863364e671
+Велоцираптор · Raptor.glb · Meshy 01a2bba4-d4ce-75ab-9dab-2afda9930a4c
+Анкилозавр · Ankylo.glb · Meshy 01a2bba5-7a80-73bf-bac2-a4820a2a3e73
+Спинозавр · Spino.glb · Meshy 01a2bbc0-8e5d-70c6-ad9b-e7e47ed4a91e
+Паразауролоф · Parasaur.glb · Meshy 01a2bbc0-9559-7467-b859-3bdf51e05e40
+Пахицефалозавр · Pachy.glb · Meshy 01a2bbc0-990e-7199-b274-e513d526d892
+Кентрозавр · Kentro.glb · Meshy 01a2bbc0-9c99-773e-ab74-4056d06afc3e
+Барионикс · Baryonyx.glb · Meshy 01a2bbbf-8e88-7789-b205-2d79be21ffe2
+Стиракозавр · Styraco.glb · Meshy 01a2bbc0-a05c-738e-a5f3-0fcac2cd36b0
+Амаргазавр · Amarga.glb · Meshy 01a2bbc0-a43a-7000-8b30-b99957a22c24
+Овираптор · Oviraptor.glb · Meshy 01a2bbbf-9bf8-7427-8244-d496abc305f6
+Дилофозавр · Dilo.glb · Meshy 01a2bbc0-a837-7296-8362-3b4e00aa1a4d
+Теризинозавр · Therizino.glb · Meshy 01a2bbc3-b30c-7503-a717-514573b87640
+Карнотавр · Carno.glb · Meshy 01a2bbc3-b6e0-72d3-bbab-3a5ca1646042
+Игуанодон · Iguanodon.glb · Meshy 01a2bbc3-bacb-73bb-802c-06a956387aaa
+Карусель · ParkCarousel.glb · Meshy 01a2bbbf-23c4-7313-9321-0d6c268d5473
+Горка · ParkSlide.glb · Meshy 01a2bbbf-2a09-73b9-a5bc-6e7ffde76136
+Павильон отдыха · ParkRest.glb · Meshy 01a2bbbf-2fdb-7717-946c-d6afb332af51
+Киоск с кормом · ParkSnacks.glb · Meshy 01a2bbbf-373b-75c4-b5b2-85c5393a85ad
+
+Звуковые эффекты · Sound. Монтаж и пространственное воспроизведение в игре.
+
+Лес рассвета · новые ориентиры
+За краем листа · 1.8
+
+Маяк с бирюзовой крышей · TideLight
+Изображение · 01a2bc0a-1a0e-73ad-9253-2a629382e044
+Модель Meshy · 01a2bc0a-b5f7-7698-b5f6-22f9525c6bec
+
+Обсерватория со звёздным куполом · StarHouse
+Изображение · 01a2bc0a-2948-77c0-8bbf-e3a6b28d49a1
+Модель Meshy · 01a2bc0a-bffe-775f-8a4b-80da515c0599
+
+Солнечные ворота · SunGate
+Изображение · 01a2bc33-7a44-774e-8f9c-89be987d21a9
+Модель Meshy · 01a2bc34-3491-7598-80e4-0161315f701a
+Открытый проход и каменная облицовка подготовлены в Blender.
+
+Материалы созданы для игры в Meshy. Модели подготовлены в Blender 4.5 LTS.
+
+
+Костюм «Человек-паук» сшит по предоставленной модели spiderman_get3dmodels.glb. Для домашней сборки. Разрешение на коммерческое распространение персонажа и модели не подтверждено.
