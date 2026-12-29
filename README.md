@@ -4,12 +4,12 @@
 <h1 align="center">За краем листа</h1>
 <p align="center">
   <strong>Семейная 3D-игра на русском</strong><br>
-  1–4 игрока · 3 истории · 30 трасс · 17 режимов
+  1–4 игрока · 3 истории · 30 трасс · 18 режимов
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.16/Za-kraem-lista-Mac-1.16-26.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.16/Za-kraem-lista-Windows-x64-Setup-1.16-26.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.16"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.16"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.17/Za-kraem-lista-Mac-1.17-27.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/download/v1.17/Za-kraem-lista-Windows-x64-Setup-1.17-27.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.17"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.17"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -21,11 +21,20 @@
 
 Милана и Алиса рисуют дракончика. Он хочет домой, а дорога не помещается на листе. Откройте альбом вместе с сёстрами и помогите дракону найти путь через джунгли, море и снежные горы.
 
+## Новое в 1.17 · Раскраски
+
+Откройте **«Играть» → «Краски и поиск» → «Раскраски»**. Все 50 рисунков доступны сразу. Подберите цвета по цифрам, раскрасьте героя по частям или рисуйте свободно кистью и мелком. Игра помнит каждый вариант отдельно.
+
+<p align="center">
+  <img src="docs/images/coloring-album.jpg" width="49%" alt="Портреты героев в альбоме раскрасок">
+  <img src="docs/images/coloring.jpg" width="49%" alt="Милана со звёздочкой и палитра с цифрами">
+</p>
+
 ## С чего начать
 
 Нажмите **«Играть»**. Первая плитка открывает **«Лес рассвета»**. Ищите огоньки в лесу, открывайте заклинания и знакомьтесь с его обитателями.
 
-![В Игровой десять плиток. Слева вверху Лес рассвета и Истории](docs/images/room-116.jpg)
+![В Игровой десять плиток. Слева вверху Лес рассвета и Истории](docs/images/room-117.jpg)
 
 Вторая плитка, **«Истории»**, открывает три книги по десять глав. В первой вы ищете дорогу для дракона, во второй вместе с Кляксой возвращаете улыбки на семейный портрет, а в третьей догоняете вещи, которые взяли отпуск.
 
@@ -48,7 +57,7 @@
   <img src="docs/images/potions.jpg" width="49%" alt="Рецепт зелья в «Лавке Огонька»">
 </p>
 
-<p align="center"><a href="docs/guide.md"><strong>Открыть путеводитель по всем 17 режимам →</strong></a></p>
+<p align="center"><a href="docs/guide.md"><strong>Открыть путеводитель по всем 18 режимам →</strong></a></p>
 
 ## Постройте свой остров
 
@@ -76,11 +85,11 @@
 
 | Платформа | Что понадобится | Как начать |
 | --- | --- | --- |
-| [Скачать для Mac](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.16/Za-kraem-lista-Mac-1.16-26.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
-| [Скачать для Windows](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.16/Za-kraem-lista-Windows-x64-Setup-1.16-26.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Mac](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.17/Za-kraem-lista-Mac-1.17-27.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
+| [Скачать для Windows](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.17/Za-kraem-lista-Windows-x64-Setup-1.17-27.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
 | iPhone | Отдельная тестовая сборка | [Посмотреть вертикальный и горизонтальный интерфейсы](docs/phone.md) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.16/SHA256SUMS.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/za-kraem-lista/releases/download/v1.17/SHA256SUMS.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 

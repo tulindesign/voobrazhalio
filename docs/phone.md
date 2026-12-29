@@ -2,7 +2,7 @@
 
 # За краем листа на iPhone
 
-Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.16) доступны установщики для Mac и Windows.
+Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/za-kraem-lista/releases/tag/v1.17) доступны установщики для Mac и Windows.
 
 ## Поверните телефон
 
@@ -11,13 +11,23 @@
 <p align="center">
   <img src="images/phone-stories-116.jpg" width="30%" alt="Обложки историй и названия под ними">
   <img src="images/phone-races-116.jpg" width="30%" alt="Трассы по две в ряд">
-  <img src="images/phone-room-116.jpg" width="30%" alt="Десять плиток в два столбца">
+  <img src="images/phone-room-117.jpg" width="30%" alt="Десять плиток в два столбца">
 </p>
 
 Нажмите **«Играть»**. Выберите **«Истории»** для книг или **«Гонки» → «Забеги»** для трасс.
 
 <p align="center">
   <img src="images/phone-dress.jpg" width="30%" alt="Портретная примерка с лентой платьев под героем">
+</p>
+
+## Раскраски
+
+Выберите **«Краски и поиск» → «Раскраски»**. Сведите или разведите два пальца для изменения масштаба. При повороте палитра переедет с нижнего края вправо. Ваши мазки сохранятся.
+
+<p align="center">
+  <img src="images/coloring-numbers.jpg" width="30%" alt="Выбор краски по номеру">
+  <img src="images/coloring-free.jpg" width="30%" alt="Свободное рисование на листе с дракончиком">
+  <img src="images/coloring-parts.jpg" width="30%" alt="Отдельный выбор цвета глаз, волос, рук и одежды Миланы">
 </p>
 
 ## Гардероб
