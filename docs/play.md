@@ -2,13 +2,13 @@
 
 # Первый запуск
 
-Скачайте установщик для своего компьютера. В [выпуске 1.23](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.23) также есть архивы **Source code**. В них лежат файлы этой страницы и иллюстрации. Для игры нужен DMG или EXE.
+Скачайте установщик для своего компьютера. В [выпуске 1.24](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.24) также есть архивы **Source code**. В них лежат файлы этой страницы и иллюстрации. Для игры нужен DMG или EXE.
 
 Прежнее название игры — «За краем листа». Чтобы продолжить с прежнего места, обновляйте игру под той же учётной записью. Перед обновлением закройте игру.
 
 ## Mac
 
-[Скачать для macOS, 625 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.23/Voobrazhalio-Mac-1.23-35.dmg)
+[Скачать для macOS, 664 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.24/Voobrazhalio-Mac-1.24-37.dmg)
 
 1. Откройте скачанный DMG. Одна сборка подходит для чипов Apple и процессоров Intel, начиная с macOS 13.
 2. Перетащите «Воображалио» в «Программы» и извлеките образ.
@@ -18,7 +18,7 @@
 
 ## Windows
 
-[Скачать для Windows x64, 622 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.23/Voobrazhalio-Windows-x64-Setup-1.23-35.exe)
+[Скачать для Windows x64, 658 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.24/Voobrazhalio-Windows-x64-Setup-1.24-37.exe)
 
 1. Понадобятся около 800 МБ свободного места и Microsoft Edge или Google Chrome. Игра открывается в отдельном окне.
 2. Закройте предыдущую версию игры, если она запущена. Откройте EXE. Установщик не подписан сертификатом издателя, поэтому Windows может показать предупреждение.
@@ -27,18 +27,18 @@
 <details>
 <summary><strong>Как проверить скачанный файл</strong></summary>
 
-Откройте [список SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.23/SHA256SUMS.txt) и сравните всю строку для своего файла с результатом команды. Запускайте её из папки, куда сохранили установщик.
+Откройте [список SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.24/SHA256SUMS.txt) и сравните всю строку для своего файла с результатом команды. Запускайте её из папки, куда сохранили установщик.
 
 **Терминал на Mac**
 
 ```sh
-shasum -a 256 Voobrazhalio-Mac-1.23-35.dmg
+shasum -a 256 Voobrazhalio-Mac-1.24-37.dmg
 ```
 
 **PowerShell в Windows**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Voobrazhalio-Windows-x64-Setup-1.23-35.exe
+Get-FileHash -Algorithm SHA256 .\Voobrazhalio-Windows-x64-Setup-1.24-37.exe
 ```
 
 Регистр букв не важен. Если цифры или буквы отличаются, не запускайте файл. [Справка Microsoft о Get-FileHash](https://learn.microsoft.com/ru-ru/powershell/module/microsoft.powershell.utility/get-filehash)
@@ -100,7 +100,9 @@ Get-FileHash -Algorithm SHA256 .\Voobrazhalio-Windows-x64-Setup-1.23-35.exe
 
 ### Камера и микрофон
 
-Камера нужна для управления жестами. На главном экране нажмите на значок камеры, встаньте в рамку, поднимите руку до появления галочки и опустите её. Для обычной игры доступны клавиатура и геймпад.
+Для игры **«Найди дома»** откройте «Краски и поиск» и включите камеру внутри задания. [Правила поиска](guide.md#найди-дома)
+
+Камера также нужна для управления жестами. На главном экране нажмите на значок камеры, встаньте в рамку, поднимите руку до появления галочки и опустите её. Для обычной игры доступны клавиатура и геймпад.
 
 В разделе **«Играть» → «Загадки»** можно нажать на картинку или выбрать **«Ответить голосом»**. Изображение с камеры и голосовые ответы обрабатываются локально.
 

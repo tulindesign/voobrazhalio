@@ -4,12 +4,12 @@
 <h1 align="center">Воображалио</h1>
 <p align="center">
   <strong>Семейная 3D-игра на русском</strong><br>
-  1–4 игрока · 3 истории · 30 трасс · 18 режимов
+  1–4 игрока · 3 истории · 30 трасс · 19 режимов
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.23/Voobrazhalio-Mac-1.23-35.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.23/Voobrazhalio-Windows-x64-Setup-1.23-35.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.23"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.23"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.24/Voobrazhalio-Mac-1.24-37.dmg"><img src="docs/images/macos.svg" width="226" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.24/Voobrazhalio-Windows-x64-Setup-1.24-37.exe"><img src="docs/images/windows.svg" width="226" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.24"><img src="docs/images/notes.svg" width="226" alt="Что нового в версии 1.24"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -21,7 +21,15 @@
 
 **Стройте острова, раскрашивайте сцены или отправляйтесь в одну из трёх историй.** Нажмите «Играть» и выберите занятие. Можно играть одному или вместе за одним экраном.
 
-### Что нового в 1.23
+### Найди дома · Новое в 1.24
+
+Кто первым отыщет что-нибудь пушистое? Выберите **«Играть» → «Краски и поиск» → «Найди дома»**. Наведите камеру на предмет и нажмите **«Проверить»**. За находку вы получите звезду. В каждом круге 50 разных заданий, порядок меняется.
+
+![Задание найти что-то зелёное и экран включения камеры](docs/images/home-hunt-124.jpg)
+
+Игра проверяет один кадр прямо на устройстве. Фотографии не записываются и никуда не отправляются. [Как играть с камерой](docs/guide.md#найди-дома)
+
+### Строительство · Версия 1.23
 
 Поставьте два домика смотрителя бок о бок. Получится дом с двумя входами под одной крышей. Третья комната может продолжить фасад или повернуть за угол. **Коснитесь комнаты ещё раз тем же инструментом**, чтобы над ней выросла башня. У двух соседних башен появится галерея.
 
@@ -96,7 +104,7 @@
   <img src="docs/images/potions.jpg" width="49%" alt="Рецепт зелья в «Лавке Огонька»">
 </p>
 
-<p align="center"><a href="docs/guide.md"><strong>Открыть путеводитель по всем 18 режимам →</strong></a></p>
+<p align="center"><a href="docs/guide.md"><strong>Открыть путеводитель по всем 19 режимам →</strong></a></p>
 
 ## Постройте свой остров
 
@@ -124,11 +132,11 @@
 
 | Платформа | Что понадобится | Как начать |
 | --- | --- | --- |
-| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.23/Voobrazhalio-Mac-1.23-35.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
-| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.23/Voobrazhalio-Windows-x64-Setup-1.23-35.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.24/Voobrazhalio-Mac-1.24-37.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
+| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.24/Voobrazhalio-Windows-x64-Setup-1.24-37.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
 | iPhone | Отдельная тестовая сборка | [Посмотреть вертикальный и горизонтальный интерфейсы](docs/phone.md) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.23/SHA256SUMS.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [Контрольные суммы SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.24/SHA256SUMS.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 
