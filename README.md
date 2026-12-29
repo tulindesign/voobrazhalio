@@ -7,10 +7,10 @@
   1–4 игрока · 3 истории · 30 трасс · 19 режимов
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Mac-1.27-40.dmg"><img src="docs/images/macos.svg" width="204" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Windows-x64-Setup-1.27-40.exe"><img src="docs/images/windows.svg" width="204" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Android-1.27-40.apk"><img src="docs/images/android.svg" width="204" alt="Скачать для Android 10 и новее · APK"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.27"><img src="docs/images/notes.svg" width="204" alt="Что нового в версии 1.27"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Mac-1.29-42.dmg"><img src="docs/images/macos.svg" width="204" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Windows-x64-Setup-1.29-42.exe"><img src="docs/images/windows.svg" width="204" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Android-1.29-42.apk"><img src="docs/images/android.svg" width="204" alt="Скачать для Android 10 и новее · APK"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.29"><img src="docs/images/notes.svg" width="204" alt="Что нового в версии 1.29"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -22,13 +22,26 @@
 
 **Стройте острова, раскрашивайте сцены или отправляйтесь в одну из трёх историй.** Нажмите «Играть» и выберите занятие. Можно играть одному или вместе за одним экраном.
 
-### Теперь на Android
+### Большие парки и четыре героя · 1.29
 
-[Скачайте игру для Android 10 и новее](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Android-1.27-40.apk) · APK, 571 МБ. После установки можно играть без интернета. Поверните телефон во время стройки, чтобы видеть больше острова. Прогресс останется на устройстве.
+Нажмите на карту в режиме строительства, чтобы расширить остров до 69 × 63 клеток. Проложите дорожки для гостей. В зоопарке можно купить кормушку, навес или арку и отнести подарок прямо в вольер.
+
+<p align="center">
+  <img src="docs/images/park-128.jpg" width="49%" alt="Посетители на дорожках зоопарка">
+  <img src="docs/images/park-delivery-128.jpg" width="49%" alt="Кормушка, навес и арка для малых панд">
+</p>
+
+В открытой версии четыре героя и одна детская. При продолжении истории игра подберёт доступных героев для прежней команды. Пройденные главы сохранятся.
+
+![Выбор героя. Милана, Алиса, мама Катя и папа Тим](docs/images/leads-129.jpg)
+
+### Игра на Android
+
+[Скачайте игру для Android 10 и новее](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Android-1.29-42.apk) · APK, 552 МБ. После установки можно играть без интернета. Поверните телефон во время стройки, чтобы видеть больше острова. Прогресс останется на устройстве.
 
 [Как установить и обновить игру](docs/play.md#android) · [Снимки с экрана](docs/phone.md#android)
 
-### Музыка в меню · Новое в 1.27
+### Музыка в меню
 
 В меню музыка звучит тише и плавно затихает, когда вы начинаете играть. В «Найди дома» за верную находку слышен короткий сигнал. Громкость музыки и эффектов можно [настроить отдельно](docs/play.md#музыка-и-эффекты).
 
@@ -90,21 +103,21 @@
 
 Таймер изначально выключен. Выберите подходящие задания из 34 готовых или напишите свои. [Как настроить перерывы и сохранить запасной код](docs/play.md#время-и-задания)
 
-## 100 раскрасок
+## 89 раскрасок
 
-Загляните в **«Играть» → «Краски и поиск» → «Раскраски»**. В одном альбоме собраны 50 небольших рисунков и 50 больших сцен. Начать можно с любого листа.
+Загляните в **«Играть» → «Краски и поиск» → «Раскраски»**. В одном альбоме собраны 46 небольших рисунков, 10 панорам и 33 сцены по кадрам игры. Начать можно с любого листа.
 
 ![Милана и дракон у мельницы. Кадр из игры, контур для раскраски и вариант с выбранными цветами](docs/images/coloring-scene-119.png)
 
 На втором листе выберите **«По частям»**. Коснитесь неба и попробуйте несколько оттенков. Выберите брюки Миланы и поменяйте их цвет. Небо сохранит свой оттенок. Если хочется рисовать кистью или подбирать краски по номерам, откройте тот же лист в другом режиме. Каждая версия сохраняется отдельно.
 
-[Как раскрашивать](docs/guide.md#раскраски) · [40 сцен крупным планом](docs/images/coloring-scenes-119.png) · [Управление на телефоне](docs/phone.md#раскраски)
+[Как раскрашивать](docs/guide.md#раскраски) · [Открыть альбом](docs/images/coloring-album-129.jpg) · [Управление на телефоне](docs/phone.md#раскраски)
 
 ## С чего начать
 
 Нажмите **«Играть»**. Первая плитка открывает **«Лес рассвета»**. Ищите огоньки в лесу, открывайте заклинания и знакомьтесь с его обитателями.
 
-![В Игровой десять плиток. Слева вверху Лес рассвета и Истории](docs/images/room-117.jpg)
+![В Игровой десять плиток. Слева вверху Лес рассвета и Истории](docs/images/room-129.jpg)
 
 Вторая плитка, **«Истории»**, открывает три книги по десять глав. В первой вы ищете дорогу для дракона, во второй вместе с Кляксой возвращаете улыбки на семейный портрет, а в третьей догоняете вещи, которые взяли отпуск.
 
@@ -144,23 +157,23 @@
 
 ## Придумайте героя
 
-Выберите одного из восьми героев или создайте своего. Настройте черты лица, пропорции и тон кожи. Примерьте платье или куртку, подберите обувь и сохраните образ для игры.
+Выберите Милану, Алису, маму Катю или папу Тима. Можно создать и своего героя. Настройте черты лица, пропорции и тон кожи. Примерьте платье или куртку, подберите обувь и сохраните образ для игры.
 
 <p align="center">
-  <img src="docs/images/creator.jpg" width="49%" alt="В редакторе меняются скулы, глаза, нос и подбородок">
-  <img src="docs/images/wardrobe.jpg" width="49%" alt="Примерка платья «Фея сада» в гардеробе">
+  <img src="docs/images/creator-129.jpg" width="49%" alt="В редакторе меняются скулы, глаза, нос и подбородок">
+  <img src="docs/images/wardrobe-129.jpg" width="49%" alt="Алиса у зеркала в гардеробе">
 </p>
 
 ## Как установить
 
 | Платформа | Что понадобится | Как начать |
 | --- | --- | --- |
-| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Mac-1.27-40.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
-| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Windows-x64-Setup-1.27-40.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
-| [Скачать для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Android-1.27-40.apk) | Android 10+, актуальный Android System WebView, WebGL 2 | Откройте скачанный APK. [Пошаговая инструкция](docs/play.md#android) |
+| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Mac-1.29-42.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
+| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Windows-x64-Setup-1.29-42.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Android-1.29-42.apk) | Android 10+, актуальный Android System WebView, WebGL 2 | Откройте скачанный APK. [Пошаговая инструкция](docs/play.md#android) |
 | iPhone | Отдельная тестовая сборка | [Посмотреть вертикальный и горизонтальный интерфейсы](docs/phone.md) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [SHA-256 для Mac и Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/SHA256SUMS.txt) · [SHA-256 для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/SHA256-Android-1.27-40.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [SHA-256 для Mac и Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/SHA256SUMS.txt) · [SHA-256 для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/SHA256-Android-1.29-42.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 

@@ -4,7 +4,7 @@
 
 ## Android
 
-[Скачать APK для Android 10+](https://github.com/tulindesign/voobrazhalio/releases/download/v1.27/Voobrazhalio-Android-1.27-40.apk) · [Как установить и обновить](play.md#android)
+[Скачать APK для Android 10+](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Android-1.29-42.apk) · [Как установить и обновить](play.md#android)
 
 На главном экране нажмите «Играть». В зоопарке выберите малую панду и коснитесь клетки рядом с её вольером. Два участка объединятся, а у панд появится малыш. Поверните экран, чтобы рассмотреть новый вольер. Кнопка или жест «Назад» откроет паузу.
 
@@ -17,7 +17,7 @@
 
 ## iPhone
 
-Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.27) доступны установщики для Android, Mac и Windows.
+Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.29) доступны установщики для Android, Mac и Windows.
 
 <p align="center"><img src="images/home-phone-122.jpg" width="275" alt="Заставка на iPhone. Название над сёстрами, кнопка «Играть» под альбомом"></p>
 
@@ -30,13 +30,13 @@
 <p align="center">
   <img src="images/phone-stories-116.jpg" width="30%" alt="Обложки историй и названия под ними">
   <img src="images/phone-races-116.jpg" width="30%" alt="Трассы по две в ряд">
-  <img src="images/phone-room-117.jpg" width="30%" alt="Десять плиток в два столбца">
+  <img src="images/phone-room-129.jpg" width="30%" alt="Десять плиток в два столбца">
 </p>
 
 Нажмите **«Играть»**. Выберите **«Истории»** для книг или **«Гонки» → «Забеги»** для трасс.
 
 <p align="center">
-  <img src="images/phone-dress.jpg" width="30%" alt="Портретная примерка с лентой платьев под героем">
+  <img src="images/phone-dress-129.jpg" width="30%" alt="Портретная примерка с лентой платьев под героем">
 </p>
 
 ## Строительство
@@ -67,7 +67,7 @@
 
 Листайте разделы влево и вправо, а вещи вверх и вниз. Чтобы повернуть героя, проведите по нему пальцем. Если повернуть сам телефон, персонаж окажется слева, каталог справа. Выбранная вещь останется на экране.
 
-![Примерка того же жёлтого платья после поворота экрана](images/phone-wide.jpg)
+![Примерка того же розового платья после поворота экрана](images/phone-wide-129.jpg)
 
 ## Управление
 
