@@ -7,10 +7,10 @@
   1–4 игрока · 3 истории · 30 трасс · 24 этапа на карте
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Mac-1.34-49.dmg"><img src="docs/images/macos.svg" width="204" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Windows-x64-Setup-1.34-49.exe"><img src="docs/images/windows.svg" width="204" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Android-1.34-49.apk"><img src="docs/images/android.svg" width="204" alt="Скачать для Android 10 и новее · APK"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.34"><img src="docs/images/notes.svg" width="204" alt="Что нового в версии 1.34"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/Voobrazhalio-Mac-1.35-50.dmg"><img src="docs/images/macos.svg" width="204" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/Voobrazhalio-Windows-x64-Setup-1.35-50.exe"><img src="docs/images/windows.svg" width="204" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/Voobrazhalio-Android-1.35-50.apk"><img src="docs/images/android.svg" width="204" alt="Скачать для Android 10 и новее · APK"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.35"><img src="docs/images/notes.svg" width="204" alt="Что нового в версии 1.35"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -22,7 +22,13 @@
 
 **Стройте острова, раскрашивайте сцены или отправляйтесь в одну из трёх историй.** Нажмите «Играть» и выберите занятие. Можно играть одному или вместе за одним экраном.
 
-[Скачать для iPhone](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-iPhone-Unsigned-1.34-49.ipa) · IPA для самостоятельной подписи, iOS 17+
+[Скачать для iPhone](https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/Voobrazhalio-iPhone-Unsigned-1.35-50.ipa) · IPA для самостоятельной подписи, iOS 17+
+
+### Сады и острова · 1.35
+
+В городе и парках попробуйте посадить несколько дубов. У каждого немного отличается крона, а после возвращения на остров деревья сохраняют свой вид. У домов меняются крыши и цветы у входа. Для [садов и островов](docs/models.md) подготовили 42 модели и 14 дополнительных вариантов.
+
+Игра занимает меньше места. Музыка, модели и распознавание предметов по-прежнему доступны без сети.
 
 ### Тропа ловкости · 1.34
 
@@ -53,7 +59,7 @@
 
 ### Игра на Android
 
-[Скачайте игру для Android 10 и новее](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Android-1.34-49.apk) · APK, 404 МБ. После установки можно играть без интернета. Поверните телефон во время стройки, чтобы видеть больше острова. Прогресс останется на устройстве.
+[Скачайте игру для Android 10 и новее](https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/Voobrazhalio-Android-1.35-50.apk) · APK, 367 МБ. После установки можно играть без интернета. Поверните телефон во время стройки, чтобы видеть больше острова. Прогресс останется на устройстве.
 
 [Как установить и обновить игру](docs/play.md#android) · [Снимки с экрана](docs/phone.md#android)
 
@@ -184,12 +190,12 @@
 
 | Платформа | Что понадобится | Как начать |
 | --- | --- | --- |
-| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Mac-1.34-49.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
-| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Windows-x64-Setup-1.34-49.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
-| [Скачать для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Android-1.34-49.apk) | Android 10+, актуальный Android System WebView, WebGL 2 | Откройте скачанный APK. [Пошаговая инструкция](docs/play.md#android) |
-| [iPhone · IPA](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-iPhone-Unsigned-1.34-49.ipa) | iOS 17+ | [Требуется своя подпись](docs/phone.md#iphone) |
+| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/Voobrazhalio-Mac-1.35-50.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
+| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/Voobrazhalio-Windows-x64-Setup-1.35-50.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/Voobrazhalio-Android-1.35-50.apk) | Android 10+, актуальный Android System WebView, WebGL 2 | Откройте скачанный APK. [Пошаговая инструкция](docs/play.md#android) |
+| [iPhone · IPA](https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/Voobrazhalio-iPhone-Unsigned-1.35-50.ipa) | iOS 17+ | [Требуется своя подпись](docs/phone.md#iphone) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [SHA-256 для Mac и Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/SHA256SUMS.txt) · [SHA-256 для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/SHA256-Android-1.34-49.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [SHA-256 для Mac и Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/SHA256SUMS.txt) · [SHA-256 для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.35/SHA256-Android-1.35-50.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 
