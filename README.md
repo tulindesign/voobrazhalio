@@ -4,13 +4,13 @@
 <h1 align="center">Воображалио</h1>
 <p align="center">
   <strong>Семейная 3D-игра на русском</strong><br>
-  1–4 игрока · 3 истории · 30 трасс · 19 режимов
+  1–4 игрока · 3 истории · 30 трасс · 24 этапа на карте
 </p>
 <p align="center">
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Mac-1.29-42.dmg"><img src="docs/images/macos.svg" width="204" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Windows-x64-Setup-1.29-42.exe"><img src="docs/images/windows.svg" width="204" alt="Скачать для Windows x64 · EXE"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Android-1.29-42.apk"><img src="docs/images/android.svg" width="204" alt="Скачать для Android 10 и новее · APK"></a>
-  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.29"><img src="docs/images/notes.svg" width="204" alt="Что нового в версии 1.29"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Mac-1.34-49.dmg"><img src="docs/images/macos.svg" width="204" alt="Скачать для macOS · DMG для Intel и Apple Silicon"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Windows-x64-Setup-1.34-49.exe"><img src="docs/images/windows.svg" width="204" alt="Скачать для Windows x64 · EXE"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Android-1.34-49.apk"><img src="docs/images/android.svg" width="204" alt="Скачать для Android 10 и новее · APK"></a>
+  <a href="https://github.com/tulindesign/voobrazhalio/releases/tag/v1.34"><img src="docs/images/notes.svg" width="204" alt="Что нового в версии 1.34"></a>
 </p>
 <p align="center">
   <a href="docs/guide.md">Режимы</a> ·
@@ -22,7 +22,23 @@
 
 **Стройте острова, раскрашивайте сцены или отправляйтесь в одну из трёх историй.** Нажмите «Играть» и выберите занятие. Можно играть одному или вместе за одним экраном.
 
-### Большие парки и четыре героя · 1.29
+[Скачать для iPhone](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-iPhone-Unsigned-1.34-49.ipa) · IPA для самостоятельной подписи, iOS 17+
+
+### Тропа ловкости · 1.34
+
+Выберите готового героя или нажмите **«Создать своего»** при первом входе. В главном меню нажмите на портрет, чтобы поменять выбор.
+
+<p align="center">
+  <img src="docs/images/welcome-134.jpg" width="28%" alt="Первый вход и создание персонажа">
+  <img src="docs/images/phone-hub-134.jpg" width="28%" alt="Восемь плиток в игровой">
+  <img src="docs/images/medals-134.jpg" width="28%" alt="Звёзды первых трёх этапов открывают эстафету">
+</p>
+
+В шести мирах вас ждут 24 этапа. В каждом мире нужно перепрыгнуть препятствия, соединить звёзды, подняться по островам и передать огонёк в эстафете. За финиш открывается следующий этап. Для нового рекорда попробуйте собрать три звезды на каждом.
+
+На Mac, Windows и Android после установки этой версии откройте **«Настройки» → «Обновление игры» → «Проверить»**. [Как работают обновления](docs/play.md#обновления)
+
+### Большие парки и четыре героя
 
 Нажмите на карту в режиме строительства, чтобы расширить остров до 69 × 63 клеток. Проложите дорожки для гостей. В зоопарке можно купить кормушку, навес или арку и отнести подарок прямо в вольер.
 
@@ -37,7 +53,7 @@
 
 ### Игра на Android
 
-[Скачайте игру для Android 10 и новее](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Android-1.29-42.apk) · APK, 552 МБ. После установки можно играть без интернета. Поверните телефон во время стройки, чтобы видеть больше острова. Прогресс останется на устройстве.
+[Скачайте игру для Android 10 и новее](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Android-1.34-49.apk) · APK, 404 МБ. После установки можно играть без интернета. Поверните телефон во время стройки, чтобы видеть больше острова. Прогресс останется на устройстве.
 
 [Как установить и обновить игру](docs/play.md#android) · [Снимки с экрана](docs/phone.md#android)
 
@@ -117,9 +133,9 @@
 
 Нажмите **«Играть»**. Первая плитка открывает **«Лес рассвета»**. Ищите огоньки в лесу, открывайте заклинания и знакомьтесь с его обитателями.
 
-![В Игровой десять плиток. Слева вверху Лес рассвета и Истории](docs/images/room-129.jpg)
+![В игровой восемь плиток. Первые две открывают лес и стройку](docs/images/hub-134.jpg)
 
-Вторая плитка, **«Истории»**, открывает три книги по десять глав. В первой вы ищете дорогу для дракона, во второй вместе с Кляксой возвращаете улыбки на семейный портрет, а в третьей догоняете вещи, которые взяли отпуск.
+Вторая плитка открывает **«Строительство»**. Третья, **«Истории»**, открывает три книги по десять глав. В первой вы ищете дорогу для дракона, во второй вместе с Кляксой возвращаете улыбки на семейный портрет, а в третьей догоняете вещи, которые взяли отпуск.
 
 <p align="center">
   <img src="docs/images/books-116.jpg" width="49%" alt="Обложки трёх историй">
@@ -168,12 +184,12 @@
 
 | Платформа | Что понадобится | Как начать |
 | --- | --- | --- |
-| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Mac-1.29-42.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
-| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Windows-x64-Setup-1.29-42.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
-| [Скачать для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Android-1.29-42.apk) | Android 10+, актуальный Android System WebView, WebGL 2 | Откройте скачанный APK. [Пошаговая инструкция](docs/play.md#android) |
-| iPhone | Отдельная тестовая сборка | [Посмотреть вертикальный и горизонтальный интерфейсы](docs/phone.md) |
+| [Скачать для Mac](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Mac-1.34-49.dmg) | macOS 13 или новее, Apple Silicon или Intel | Откройте DMG и перетащите игру в «Программы». |
+| [Скачать для Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Windows-x64-Setup-1.34-49.exe) | Windows x64, Edge или Chrome | Запустите EXE. Ярлыки появятся в «Пуске» и на рабочем столе. |
+| [Скачать для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Android-1.34-49.apk) | Android 10+, актуальный Android System WebView, WebGL 2 | Откройте скачанный APK. [Пошаговая инструкция](docs/play.md#android) |
+| [iPhone · IPA](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-iPhone-Unsigned-1.34-49.ipa) | iOS 17+ | [Требуется своя подпись](docs/phone.md#iphone) |
 
-У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [SHA-256 для Mac и Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/SHA256SUMS.txt) · [SHA-256 для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/SHA256-Android-1.29-42.txt)
+У приложения для Mac локальная подпись. Установщик для Windows без цифровой подписи издателя. При первом запуске система может показать предупреждение. [SHA-256 для Mac и Windows](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/SHA256SUMS.txt) · [SHA-256 для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/SHA256-Android-1.34-49.txt)
 
 Вдвоём можно играть на одной клавиатуре. Первый игрок ходит клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, второй — стрелками. Также доступны геймпады и управление жестами. Для ответов в «Загадках» можно выбрать картинку или включить микрофон.
 
@@ -183,4 +199,4 @@
 
 Сцены работают на [Three.js](https://threejs.org/) и [WebGL](https://www.khronos.org/webgl/). Для моделей использованы [Meshy](https://www.meshy.ai/) и [Blender](https://github.com/blender/blender). За жесты отвечает [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker/web_js), за распознавание русских ответов — [Vosk](https://alphacephei.com/vosk/). Обе функции обрабатывают данные на устройстве.
 
-[Технологии, авторы моделей и лицензии](docs/technology.md) · [Все выпуски](https://github.com/tulindesign/voobrazhalio/releases)
+[Конфиденциальность](docs/privacy.md) · [Технологии, авторы моделей и лицензии](docs/technology.md) · [Все выпуски](https://github.com/tulindesign/voobrazhalio/releases)

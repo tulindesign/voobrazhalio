@@ -4,7 +4,7 @@
 
 ## Android
 
-[Скачать APK для Android 10+](https://github.com/tulindesign/voobrazhalio/releases/download/v1.29/Voobrazhalio-Android-1.29-42.apk) · [Как установить и обновить](play.md#android)
+[Скачать APK для Android 10+](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-Android-1.34-49.apk) · [Как установить и обновить](play.md#android)
 
 На главном экране нажмите «Играть». В зоопарке выберите малую панду и коснитесь клетки рядом с её вольером. Два участка объединятся, а у панд появится малыш. Поверните экран, чтобы рассмотреть новый вольер. Кнопка или жест «Назад» откроет паузу.
 
@@ -17,7 +17,7 @@
 
 ## iPhone
 
-Версия для iPhone проходит отдельное тестирование. В [открытом выпуске](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.29) доступны установщики для Android, Mac и Windows.
+[Скачать IPA для iPhone](https://github.com/tulindesign/voobrazhalio/releases/download/v1.34/Voobrazhalio-iPhone-Unsigned-1.34-49.ipa). Нужна iOS 17 или новее. Это пакет без подписи для самостоятельной подписи. Нажатие на файл в Safari не установит игру. Выпуск в App Store готовится отдельно.
 
 <p align="center"><img src="images/home-phone-122.jpg" width="275" alt="Заставка на iPhone. Название над сёстрами, кнопка «Играть» под альбомом"></p>
 
@@ -30,7 +30,7 @@
 <p align="center">
   <img src="images/phone-stories-116.jpg" width="30%" alt="Обложки историй и названия под ними">
   <img src="images/phone-races-116.jpg" width="30%" alt="Трассы по две в ряд">
-  <img src="images/phone-room-129.jpg" width="30%" alt="Десять плиток в два столбца">
+  <img src="images/phone-hub-134.jpg" width="30%" alt="Восемь плиток в два столбца">
 </p>
 
 Нажмите **«Играть»**. Выберите **«Истории»** для книг или **«Гонки» → «Забеги»** для трасс.
