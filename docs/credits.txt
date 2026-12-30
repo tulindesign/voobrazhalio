@@ -295,6 +295,53 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+Посетители парка · Grab3D · CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Игровая обработка: две сетки детализации, уменьшенные текстуры, анимация ходьбы, интерактивные жесты.
+SHA-256 исходных файлов
+
+https://grab3d.com/models/characters/elderly-woman/
+62345960beb594398aaaf2cb970076e88796fd39da00eb8de92b98965e6e7843
+
+https://grab3d.com/models/characters/child/
+32e3733e0103bbdb6daaee5ee3429a361df6ae752709ca4396e69ed7582734ff
+
+https://grab3d.com/models/characters/man/
+c41f2bfc62b03a8dd8fbae37d201d4c73bba3806678984c6895f59a7cbf22c4f
+
+https://grab3d.com/models/characters/teen-girl/
+c449ec257223834990d05b68ee30b79850d76b1552aff449cfa5970e2d4998bb
+
+https://grab3d.com/models/characters/elderly-man/
+b81dc0c7ca87e38fafdfaa1a0493b3ab0aa644f330652560bee59127e2bb9842
+
+https://grab3d.com/models/characters/female-athlete/
+c40e86e7e3566990b46472e231b21eb5e10581a1491fc453b49f062c45c332f6
+
+https://grab3d.com/models/characters/woman-in-sweater/
+6241e2c7e4cd75aa4f303919b1fe78407bb5d30baa2f6b874f6fb9054420dc83
+
+https://grab3d.com/models/characters/teen-character/
+8609b3751ba6a9fb222a9832c1b94a0810eb20fbfaa26345e65faaeb3cb2032e
+
+https://grab3d.com/models/characters/farmer-woman/
+df055742bed19ab308a2a1492de3001ec6dd6cf01b6422858a2b47ac7ea3ebce
+
+https://grab3d.com/models/characters/hoodie-teen/
+19a4e86810479ce1586b8447b97f8de2186341534795b22305e904c70e2527f9
+
+https://grab3d.com/models/characters/woman/
+a9f2bcf774e3e9d19416c99c68a6d73041b17808def97fddf72c50d71a8b2b8c
+
+https://grab3d.com/models/characters/farmer/
+a60c5563acfa385500ac59b4f696414c1ee0c29a13372e7c2b796abbfdcd711b
+
+https://grab3d.com/models/characters/kid-in-snowsuit/
+b1da4b376aaa8d5476c7a982a0cf48fc489843925ef0cc16ab9845a5236f4586
+
+https://grab3d.com/models/characters/hiker/
+1235034c1d7224aeba9a51fe528bf80a19cd37ba67a8897a4a07d8781b96fbb1
+
 Найди дома · распознавание предметов на устройстве
 TinyCLIP · Wu et al., ICCV 2023 · MIT
 https://github.com/microsoft/Cream/tree/main/TinyCLIP
