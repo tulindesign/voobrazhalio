@@ -4,7 +4,7 @@
 
 ## Android
 
-[Скачать APK для Android 10+](https://github.com/tulindesign/voobrazhalio/releases/download/v1.39/Voobrazhalio-Android-1.39-54.apk) · [Как установить и обновить](play.md#android)
+[Скачать APK для Android 10+](https://github.com/tulindesign/voobrazhalio/releases/download/v1.40/Voobrazhalio-Android-1.40-55.apk) · [Как установить и обновить](play.md#android)
 
 На главном экране нажмите «Играть». В зоопарке выберите малую панду и коснитесь клетки рядом с её вольером. Два участка объединятся, а у панд появится малыш. Поверните экран, чтобы рассмотреть новый вольер. Кнопка или жест «Назад» откроет паузу.
 
@@ -17,7 +17,7 @@
 
 ## iPhone
 
-[Скачать IPA для iPhone](https://github.com/tulindesign/voobrazhalio/releases/download/v1.39/Voobrazhalio-iPhone-Unsigned-1.39-54.ipa). Нужна iOS 17 или новее. Это пакет без подписи для самостоятельной подписи. Нажатие на файл в Safari не установит игру. Выпуск в App Store готовится отдельно.
+[Скачать IPA для iPhone](https://github.com/tulindesign/voobrazhalio/releases/download/v1.40/Voobrazhalio-iPhone-Unsigned-1.40-55.ipa). Нужна iOS 17 или новее. Это пакет без подписи для самостоятельной подписи. Нажатие на файл в Safari не установит игру. Выпуск в App Store готовится отдельно.
 
 <p align="center"><img src="images/home-phone-122.jpg" width="275" alt="Заставка на iPhone. Название над сёстрами, кнопка «Играть» под альбомом"></p>
 

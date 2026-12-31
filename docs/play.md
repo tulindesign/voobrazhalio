@@ -2,7 +2,7 @@
 
 # Первый запуск
 
-Скачайте установщик для своего устройства. В [выпуске 1.39](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.39) также есть архивы **Source code**. В них лежат файлы этой страницы и иллюстрации. Для игры выберите APK, DMG, EXE или IPA для самостоятельной подписи.
+Скачайте установщик для своего устройства. В [выпуске 1.40](https://github.com/tulindesign/voobrazhalio/releases/tag/v1.40) также есть архивы **Source code**. В них лежат файлы этой страницы и иллюстрации. Для игры выберите APK, DMG, EXE или IPA для самостоятельной подписи.
 
 Прежнее название игры — «За краем листа». Чтобы продолжить с прежнего места, обновляйте игру под той же учётной записью. Перед обновлением закройте игру.
 
@@ -14,11 +14,11 @@
 
 ## iPhone
 
-[Скачать IPA](https://github.com/tulindesign/voobrazhalio/releases/download/v1.39/Voobrazhalio-iPhone-Unsigned-1.39-54.ipa) для iOS 17 и новее. Пакет требует собственной подписи. [Подробнее](phone.md#iphone).
+[Скачать IPA](https://github.com/tulindesign/voobrazhalio/releases/download/v1.40/Voobrazhalio-iPhone-Unsigned-1.40-55.ipa) для iOS 17 и новее. Пакет требует собственной подписи. [Подробнее](phone.md#iphone).
 
 ## Mac
 
-[Скачать для macOS, 434 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.39/Voobrazhalio-Mac-1.39-54.dmg)
+[Скачать для macOS, 436 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.40/Voobrazhalio-Mac-1.40-55.dmg)
 
 1. Откройте скачанный DMG. Одна сборка подходит для чипов Apple и процессоров Intel, начиная с macOS 13.
 2. Перетащите «Воображалио» в «Программы» и извлеките образ.
@@ -28,7 +28,7 @@
 
 ## Windows
 
-[Скачать для Windows x64, 433 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.39/Voobrazhalio-Windows-x64-Setup-1.39-54.exe)
+[Скачать для Windows x64, 433 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.40/Voobrazhalio-Windows-x64-Setup-1.40-55.exe)
 
 1. Понадобятся около 800 МБ свободного места и Microsoft Edge или Google Chrome. Игра открывается в отдельном окне.
 2. Закройте предыдущую версию игры, если она запущена. Откройте EXE. Установщик не подписан сертификатом издателя, поэтому Windows может показать предупреждение.
@@ -36,9 +36,9 @@
 
 ## Android
 
-[Скачать для Android 10 и новее, 381 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.39/Voobrazhalio-Android-1.39-54.apk) · [SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.39/SHA256-Android-1.39-54.txt)
+[Скачать для Android 10 и новее, 381 МБ](https://github.com/tulindesign/voobrazhalio/releases/download/v1.40/Voobrazhalio-Android-1.40-55.apk) · [SHA-256](https://github.com/tulindesign/voobrazhalio/releases/download/v1.40/SHA256-Android-1.40-55.txt)
 
-1. На телефоне или планшете откройте ссылку выше. Если вы читаете это на компьютере, отсканируйте [QR-код выпуска](images/android-qr-latest.png) и выберите Android APK. Дождитесь загрузки файла `Voobrazhalio-Android-1.39-54.apk` и откройте его из «Загрузок».
+1. На телефоне или планшете откройте ссылку выше. Если вы читаете это на компьютере, отсканируйте [QR-код выпуска](images/android-qr-latest.png) и выберите Android APK. Дождитесь загрузки файла `Voobrazhalio-Android-1.40-55.apk` и откройте его из «Загрузок».
 2. Если Android запросит разрешение на установку, проверьте, что файл скачан из выпуска **tulindesign/voobrazhalio**. Разрешите установку для этого источника и нажмите «Установить». После установки разрешение можно отозвать. [Справка Android](https://support.google.com/android/answer/9457058?hl=ru)
 3. Нажмите «Открыть». Главы, модели и задания уже входят в APK. Для игры нужны актуальный Android System WebView с поддержкой WebGL 2 и графика OpenGL ES 3.0. Камера нужна для жестов и «Найди дома». Её можно не включать.
 4. Для обновления откройте новый APK поверх установленной игры. Не удаляйте приложение и не очищайте его данные, чтобы сохранить прогресс на этом устройстве.
@@ -48,24 +48,24 @@
 <details>
 <summary><strong>Как проверить скачанный файл</strong></summary>
 
-Откройте [SHA-256 для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.39/SHA256-Android-1.39-54.txt) или [список SHA-256 для компьютеров](https://github.com/tulindesign/voobrazhalio/releases/download/v1.39/SHA256SUMS.txt) и сравните всю строку для своего файла с результатом команды. Запускайте её из папки, куда сохранили установщик.
+Откройте [SHA-256 для Android](https://github.com/tulindesign/voobrazhalio/releases/download/v1.40/SHA256-Android-1.40-55.txt) или [список SHA-256 для компьютеров](https://github.com/tulindesign/voobrazhalio/releases/download/v1.40/SHA256SUMS.txt) и сравните всю строку для своего файла с результатом команды. Запускайте её из папки, куда сохранили установщик.
 
 **Проверка APK в терминале на Mac**
 
 ```sh
-shasum -a 256 Voobrazhalio-Android-1.39-54.apk
+shasum -a 256 Voobrazhalio-Android-1.40-55.apk
 ```
 
 **Терминал на Mac**
 
 ```sh
-shasum -a 256 Voobrazhalio-Mac-1.39-54.dmg
+shasum -a 256 Voobrazhalio-Mac-1.40-55.dmg
 ```
 
 **PowerShell в Windows**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Voobrazhalio-Windows-x64-Setup-1.39-54.exe
+Get-FileHash -Algorithm SHA256 .\Voobrazhalio-Windows-x64-Setup-1.40-55.exe
 ```
 
 Регистр букв не важен. Если цифры или буквы отличаются, не запускайте файл. [Справка Microsoft о Get-FileHash](https://learn.microsoft.com/ru-ru/powershell/module/microsoft.powershell.utility/get-filehash)
